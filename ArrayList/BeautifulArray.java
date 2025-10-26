@@ -24,7 +24,7 @@ public class BeautifulArray {
     }
 
     public static void main(String[] args) {
-        // Not solved !! (Shraddha se nhi smjh aya ab striver se krunga aage)
+        // Not solved !! 
         System.out.println(beautiful(5));
     }
 }
